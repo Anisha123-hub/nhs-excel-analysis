@@ -1,0 +1,73 @@
+Month,Trust,Region,A&E Attendances,Within 4 Hours,Over 4 Hours,Emergency Admissions,Average Wait (mins),Bed Occupancy %
+2025-01-01,North London General,North London,10284,7887,2397,2337,249.5,89.4
+2025-01-01,West London Hospital,West London,10686,8412,2274,2562,240.4,91.1
+2025-01-01,South London Medical Centre,South London,11564,8673,2891,2636,262.4,92.3
+2025-01-01,East London General,East London,13219,10177,3042,3243,248.1,93.1
+2025-01-01,Central London Hospital,Central London,14266,11025,3241,3705,245.9,93.2
+2025-01-01,Riverside NHS Centre,West London,14674,10699,3975,4016,261.5,92.8
+2025-02-01,North London General,North London,9369,7406,1963,2017,243.8,88.8
+2025-02-01,West London Hospital,West London,10658,8434,2224,2581,246.3,91.4
+2025-02-01,South London Medical Centre,South London,11955,9420,2535,2959,246.8,90.8
+2025-02-01,East London General,East London,12095,9082,3013,2852,254.7,91.1
+2025-02-01,Central London Hospital,Central London,13180,10332,2848,3273,250.1,94.5
+2025-02-01,Riverside NHS Centre,West London,14026,10535,3491,3524,254.1,95.6
+2025-03-01,North London General,North London,9483,7493,1990,2124,250.4,89.3
+2025-03-01,West London Hospital,West London,10168,8109,2059,2467,251.0,91.1
+2025-03-01,South London Medical Centre,South London,11272,8868,2404,2750,239.8,92.7
+2025-03-01,East London General,East London,12270,9550,2720,2908,245.7,93.9
+2025-03-01,Central London Hospital,Central London,13219,10449,2770,3217,249.5,94.4
+2025-03-01,Riverside NHS Centre,West London,13855,10662,3193,3504,248.8,93.9
+2025-04-01,North London General,North London,8639,7239,1400,1882,239.1,89.4
+2025-04-01,West London Hospital,West London,9344,7644,1700,2015,231.4,89.2
+2025-04-01,South London Medical Centre,South London,10678,8463,2215,2577,251.2,90.9
+2025-04-01,East London General,East London,11479,9486,1993,2810,251.4,93.3
+2025-04-01,Central London Hospital,Central London,11713,9401,2312,2816,255.6,93.6
+2025-04-01,Riverside NHS Centre,West London,13322,10559,2763,3308,247.3,93.2
+2025-05-01,North London General,North London,8929,7589,1340,1900,234.0,88.6
+2025-05-01,West London Hospital,West London,9114,7671,1443,2022,239.5,90.9
+2025-05-01,South London Medical Centre,South London,9978,8071,1907,2253,255.6,92.7
+2025-05-01,East London General,East London,10638,8639,1999,2592,234.5,91.4
+2025-05-01,Central London Hospital,Central London,12305,10022,2283,3004,237.0,92.8
+2025-05-01,Riverside NHS Centre,West London,12350,9515,2835,3205,244.3,94.2
+2025-06-01,North London General,North London,8794,7194,1600,1976,253.0,88.4
+2025-06-01,West London Hospital,West London,9349,7922,1427,2110,227.8,90.5
+2025-06-01,South London Medical Centre,South London,10355,8597,1758,2509,236.7,91.7
+2025-06-01,East London General,East London,10789,8735,2054,2638,235.4,90.7
+2025-06-01,Central London Hospital,Central London,11552,9020,2532,2929,254.1,90.7
+2025-06-01,Riverside NHS Centre,West London,12729,10225,2504,3206,255.9,94.4
+2025-07-01,North London General,North London,8172,6821,1351,1743,237.6,89.8
+2025-07-01,West London Hospital,West London,9647,8178,1469,2220,233.9,91.4
+2025-07-01,South London Medical Centre,South London,10541,8573,1968,2359,247.3,90.6
+2025-07-01,East London General,East London,10942,8844,2098,2745,249.0,93.5
+2025-07-01,Central London Hospital,Central London,11430,8915,2515,2958,259.4,91.1
+2025-07-01,Riverside NHS Centre,West London,12333,9601,2732,3187,250.7,92.4
+2025-08-01,North London General,North London,8445,7177,1268,1750,241.4,91.0
+2025-08-01,West London Hospital,West London,9106,7291,1815,2212,254.9,92.1
+2025-08-01,South London Medical Centre,South London,10593,8820,1773,2393,238.2,90.1
+2025-08-01,East London General,East London,11048,9140,1908,2584,227.9,91.5
+2025-08-01,Central London Hospital,Central London,12256,9969,2287,3009,248.2,93.4
+2025-08-01,Riverside NHS Centre,West London,13072,10379,2693,3484,240.3,92.5
+2025-09-01,North London General,North London,8609,7093,1516,1904,246.7,88.4
+2025-09-01,West London Hospital,West London,9998,8106,1892,2405,244.9,89.1
+2025-09-01,South London Medical Centre,South London,10770,8432,2338,2440,253.7,92.0
+2025-09-01,East London General,East London,11340,8972,2368,2917,251.0,92.4
+2025-09-01,Central London Hospital,Central London,11990,9519,2471,2992,250.6,92.9
+2025-09-01,Riverside NHS Centre,West London,13067,9999,3068,3482,249.8,93.1
+2025-10-01,North London General,North London,9507,7785,1722,2079,252.4,91.7
+2025-10-01,West London Hospital,West London,9704,7777,1927,2357,258.5,89.3
+2025-10-01,South London Medical Centre,South London,10789,8586,2203,2427,244.4,90.0
+2025-10-01,East London General,East London,11696,9135,2561,2733,259.9,93.0
+2025-10-01,Central London Hospital,Central London,12948,10407,2541,3382,246.7,93.6
+2025-10-01,Riverside NHS Centre,West London,13764,10482,3282,3646,267.5,92.4
+2025-11-01,North London General,North London,9298,7623,1675,2113,233.6,89.6
+2025-11-01,West London Hospital,West London,10304,8277,2027,2257,249.4,90.3
+2025-11-01,South London Medical Centre,South London,11499,8876,2623,2854,243.5,92.3
+2025-11-01,East London General,East London,12757,9762,2995,2922,262.5,93.0
+2025-11-01,Central London Hospital,Central London,13086,9833,3253,3274,264.6,93.4
+2025-11-01,Riverside NHS Centre,West London,13841,10230,3611,3757,272.5,94.1
+2025-12-01,North London General,North London,10573,8215,2358,2342,251.3,89.1
+2025-12-01,West London Hospital,West London,11053,8793,2260,2618,256.8,92.9
+2025-12-01,South London Medical Centre,South London,11855,9207,2648,2857,249.5,92.4
+2025-12-01,East London General,East London,13496,10188,3308,3341,250.4,94.4
+2025-12-01,Central London Hospital,Central London,14446,10613,3833,3770,256.2,93.3
+2025-12-01,Riverside NHS Centre,West London,14705,11108,3597,3749,268.9,95.4
