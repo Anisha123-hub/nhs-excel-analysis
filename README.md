@@ -1,5 +1,11 @@
 # NHS A&E Performance Analysis – Excel
 
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoftexcel&logoColor=white) ![Data](https://img.shields.io/badge/Dataset-Synthetic-64748b)
+
+| A&E attendances | Four-hour performance | Average wait |
+| :---: | :---: | :---: |
+| **816,980** | **79.1%** | **248.4 min** |
+
 ## About
 
 This is a beginner Excel project using a fictional NHS-style A&E dataset.
